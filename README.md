@@ -46,3 +46,12 @@ The paper: https://arxiv.org/abs/1409.3215
 The write-up is in the notes. The summary only points there.
 
 - [Notes](sequence-to-sequence-learning-with-neural-networks/notes.md)
+
+### 5. Why Does Surprisal From Larger Transformer-Based Language Models Provide a Poorer Fit to Human Reading Times?
+
+Byung-Doh Oh and William Schuler. TACL 2023.
+
+The paper: https://arxiv.org/abs/2302.13089
+
+- [Summary](oh-schuler-2023/summary.md)
+- [Notes](oh-schuler-2023/notes.md)
